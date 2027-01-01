@@ -4,10 +4,6 @@
   <Leather_AlligatorMan.label>alligatorman skin</Leather_AlligatorMan.label>
   <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
   <Leather_AlligatorMan.description>Tanned, dried, scraped skin. A good traditional material for making clothes and bags.</Leather_AlligatorMan.description>
-  <!-- EN: armadillo skin -->
-  <Leather_Armadillo.label>armadillo skin</Leather_Armadillo.label>
-  <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
-  <Leather_Armadillo.description>Tanned, dried, scraped skin. A good traditional material for making clothes and bags.</Leather_Armadillo.description>
   <!-- EN: bardelot hide -->
   <Leather_Bardelot.label>bardelot hide</Leather_Bardelot.label>
   <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
@@ -20,6 +16,10 @@
   <Leather_BlackBearMan.label>black bear man leather</Leather_BlackBearMan.label>
   <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
   <Leather_BlackBearMan.description>Tanned, dried, scraped skin. A good traditional material for making clothes and bags.</Leather_BlackBearMan.description>
+  <!-- EN: armadillo skin -->
+  <Leather_BoR_Armadillo.label>armadillo skin</Leather_BoR_Armadillo.label>
+  <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
+  <Leather_BoR_Armadillo.description>Tanned, dried, scraped skin. A good traditional material for making clothes and bags.</Leather_BoR_Armadillo.description>
   <!-- EN: giantala leather -->
   <Leather_Giantala.label>giantala leather</Leather_Giantala.label>
   <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->

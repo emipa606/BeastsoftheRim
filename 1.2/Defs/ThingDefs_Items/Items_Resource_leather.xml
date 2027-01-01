@@ -12,7 +12,7 @@
     </stuffProps>
   </ThingDef>
   <ThingDef ParentName="LeatherBase">
-    <defName>Leather_Armadillo</defName>
+    <defName>Leather_BoR_Armadillo</defName>
     <label>armadillo skin</label>
     <graphicData>
       <color>(185,125,79)</color>

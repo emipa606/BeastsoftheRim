@@ -1,5 +1,9 @@
 # Changelog for BeastsoftheRim
 
+1.7.1 - Updated chinese translation, thanks to BillKindCode
+Changed the armadillo defname as to not conflict with the vanilla armadillo
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 
